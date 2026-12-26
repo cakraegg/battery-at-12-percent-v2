@@ -7,7 +7,7 @@
 Entry for the make.fun competition **Battery at 12 Percent: The Funniest One-Line Excuse**.
 
 `main.py` is deterministic and zero-dependency: it writes one fixed line to
-`/output/entry.txt` on every run.
+`/output/entry.txt` on every run. No randomness, no clock, no network.
 
 > Consider this my two weeks' notice, effective immediately: 12% was all the notice your 47 open tabs deserved.
 

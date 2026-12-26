@@ -3,12 +3,18 @@
 
 One fixed line, written verbatim to /output/entry.txt on every run.
 Deterministic, zero-dependency: no randomness, no clock, no network.
+
+The joke: the battery resigns like an employee, and the notice period
+it gave is exactly the charge it had left — blamed on the 47 open tabs.
 """
 
 import os
 import sys
 
-LINE = "Consider this my two weeks' notice, effective immediately: 12% was all the notice your 47 open tabs deserved."
+LINE = (
+    "Consider this my two weeks' notice, effective immediately: "
+    "12% was all the notice your 47 open tabs deserved."
+)
 
 
 def main() -> int:
